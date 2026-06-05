@@ -1,0 +1,12 @@
+{
+  "token": "token_hehe",
+  "sourceServerId": "1469997067534336174",
+  "targetServerId": "1169129021934669855",
+  "clone": {
+    "roles": true,
+    "emojis": true,
+    "channels": true,
+    "messages": true,
+    "permissions": true
+  }
+}

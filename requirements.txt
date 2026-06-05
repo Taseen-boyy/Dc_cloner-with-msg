@@ -1,0 +1,5 @@
+discord-py-self>=2.1.0
+python-dotenv
+discord-py-self
+discord-py
+discord-py-self>=2.1.0
